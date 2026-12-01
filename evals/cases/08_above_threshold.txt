@@ -1,0 +1,13 @@
+From: billing@example.com
+Subject: Invoice LL-5522
+
+Vendor: Lumen Logistics Pte Ltd
+Invoice No: LL-5522
+Invoice Date: 2026-11-20
+PO Ref: PO-1005
+Currency: SGD
+
+Items:
+- FRT-AIR Air freight charter | qty 1 | unit 18000.00
+
+Total: 18000.00

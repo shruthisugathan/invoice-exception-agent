@@ -1,0 +1,7 @@
+[
+  {"po_number": "PO-1001", "lines": [{"sku": "BOX-M", "received_quantity": 500}, {"sku": "TAPE-48", "received_quantity": 200}]},
+  {"po_number": "PO-1002", "lines": [{"sku": "FRT-SEA", "received_quantity": 1}]},
+  {"po_number": "PO-1003", "lines": [{"sku": "BOX-M", "received_quantity": 600}]},
+  {"po_number": "PO-1004", "lines": [{"sku": "PLT-STD", "received_quantity": 50}]},
+  {"po_number": "PO-1005", "lines": [{"sku": "FRT-AIR", "received_quantity": 1}]}
+]

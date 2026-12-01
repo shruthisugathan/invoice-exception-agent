@@ -1,0 +1,18 @@
+[
+  {"po_number": "PO-1001", "vendor_id": "V001", "currency": "SGD", "lines": [
+    {"sku": "BOX-M", "description": "Corrugated box (medium)", "quantity": 500, "unit_price": 1.20},
+    {"sku": "TAPE-48", "description": "Packing tape 48mm", "quantity": 200, "unit_price": 0.80}
+  ]},
+  {"po_number": "PO-1002", "vendor_id": "V002", "currency": "SGD", "lines": [
+    {"sku": "FRT-SEA", "description": "Sea freight Shenzhen to Singapore", "quantity": 1, "unit_price": 2400.00}
+  ]},
+  {"po_number": "PO-1003", "vendor_id": "V001", "currency": "SGD", "lines": [
+    {"sku": "BOX-M", "description": "Corrugated box (medium)", "quantity": 1000, "unit_price": 1.20}
+  ]},
+  {"po_number": "PO-1004", "vendor_id": "V003", "currency": "SGD", "lines": [
+    {"sku": "PLT-STD", "description": "Wooden pallet", "quantity": 50, "unit_price": 14.00}
+  ]},
+  {"po_number": "PO-1005", "vendor_id": "V002", "currency": "SGD", "lines": [
+    {"sku": "FRT-AIR", "description": "Air freight charter", "quantity": 1, "unit_price": 18000.00}
+  ]}
+]

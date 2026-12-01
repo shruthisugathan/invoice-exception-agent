@@ -1,0 +1,13 @@
+From: billing@example.com
+Subject: Invoice LL-5523
+
+Vendor: Lumen Logistics
+Invoice No: LL-5523
+Invoice Date: 2026-11-20
+PO Ref: none
+Currency: SGD
+
+Items:
+- FRT-SEA Sea freight Shenzhen to Singapore | qty 1 | unit 2400.00
+
+Total: 2400.00

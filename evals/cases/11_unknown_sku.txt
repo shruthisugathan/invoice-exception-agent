@@ -1,0 +1,13 @@
+From: billing@example.com
+Subject: Invoice INV-A-2205
+
+Vendor: Acme Packaging Pte Ltd
+Invoice No: INV-A-2205
+Invoice Date: 2026-11-20
+PO Ref: PO-1001
+Currency: SGD
+
+Items:
+- BOX-L Corrugated box (large) | qty 500 | unit 1.80
+
+Total: 900.00

@@ -1,0 +1,14 @@
+From: billing@example.com
+Subject: Invoice INV-A-2202
+
+Vendor: Acme Packaging
+Invoice No: INV-A-2202
+Invoice Date: 2026-11-20
+PO Ref: PO-1001
+Currency: SGD
+
+Items:
+- BOX-M Corrugated box (medium) | qty 500 | unit 1.22
+- TAPE-48 Packing tape 48mm | qty 200 | unit 0.80
+
+Total: 770.00

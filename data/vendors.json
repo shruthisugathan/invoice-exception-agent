@@ -1,0 +1,5 @@
+[
+  {"vendor_id": "V001", "name": "Acme Packaging Pte Ltd", "aliases": ["Acme Packaging", "ACME PKG"], "status": "active"},
+  {"vendor_id": "V002", "name": "Lumen Logistics Pte Ltd", "aliases": ["Lumen Logistics"], "status": "active"},
+  {"vendor_id": "V003", "name": "Northwind Supplies", "aliases": ["Northwind"], "status": "blocked"}
+]

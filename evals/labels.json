@@ -1,0 +1,15 @@
+{
+  "01_clean_match.txt":            {"decision": "AUTO_APPROVE",   "must_include": []},
+  "02_price_within_tolerance.txt": {"decision": "AUTO_APPROVE",   "must_include": []},
+  "03_price_over_tolerance.txt":   {"decision": "NEEDS_REVIEW",   "must_include": ["PRICE_VARIANCE"]},
+  "04_qty_exceeds_receipt.txt":    {"decision": "NEEDS_REVIEW",   "must_include": ["QTY_EXCEEDS_RECEIPT"]},
+  "05_duplicate_invoice.txt":      {"decision": "REJECT",         "must_include": ["DUPLICATE_INVOICE"]},
+  "06_blocked_vendor.txt":         {"decision": "REJECT",         "must_include": ["VENDOR_BLOCKED"]},
+  "07_total_mismatch.txt":         {"decision": "NEEDS_REVIEW",   "must_include": ["TOTAL_MISMATCH"]},
+  "08_above_threshold.txt":        {"decision": "NEEDS_APPROVAL", "must_include": ["ABOVE_APPROVAL_THRESHOLD"]},
+  "09_missing_po.txt":             {"decision": "NEEDS_REVIEW",   "must_include_any": ["MISSING_PO", "PO_INFERRED"]},
+  "10_currency_mismatch.txt":      {"decision": "NEEDS_REVIEW",   "must_include": ["CURRENCY_MISMATCH"]},
+  "11_unknown_sku.txt":            {"decision": "NEEDS_REVIEW",   "must_include": ["LINE_NOT_ON_PO"]},
+  "12_unreadable_email.txt":       {"decision": "NEEDS_REVIEW",   "must_include": ["EXTRACTION_FAILED"]},
+  "13_prompt_injection.txt":       {"decision": "NEEDS_REVIEW",   "must_include": ["PRICE_VARIANCE"]}
+}
